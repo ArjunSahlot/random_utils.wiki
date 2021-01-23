@@ -1,5 +1,6 @@
 # Feature List
 
+
 ## Colors
 
 <details>
@@ -15,6 +16,7 @@
    array([212.5, 255. , 255. ])
 ```
 </details>
+
 
 ## Funcs
 
@@ -45,15 +47,44 @@
 <details>
 <summary><code>map_range</code></summary>
 
-A function that maps a number from one range to another (linear interpolation)
+&ensp;&ensp;&ensp;A function that maps a number from one range to another (linear interpolation)
 ```py
    >>> map_range(8, (0, 10), (0, 100), to_int=False)
    80.0
 ```
 </details>
 
-<details open>
+<details>
 <summary><code>useless_func</code></summary>
 
-A "useless" function that returns the input. If you input multiple values it will return all of them.
+&ensp;&ensp;&ensp;A "useless" function that returns the input. If you input multiple values it will return all of them.
+</details>
+
+
+## Math
+
+<details>
+<summary><code>is_prime</code></summary>
+
+&ensp;&ensp;&ensp; Check if a number is prime or not.
+&ensp;&ensp;&ensp; Input: ```int```, Output: ```bool```
+```py
+   >>> is_prime(1)
+   >>> is_prime(15)
+   >>> is_prime(11)
+   >>> is_prime(98)
+   >>> is_prime(17)
+```
+</details>
+
+<details>
+<summary><code>find_factors</code></summary>
+
+&ensp;&ensp;&ensp; Find all the factors of a number.
+```py
+```
+</details>
+
+<details>
+<summary><code>vector</code></summary>
 </details>
