@@ -132,6 +132,6 @@ A large class of very useful vector methods.
 &ensp;&ensp;&ensp; ```__floordiv__(scalar) -> Vector```: Returns division of itself and scalar  
 &ensp;&ensp;&ensp; ```__mul__(vec) -> Vector```: Returns product of multiplied vectors  
 &ensp;&ensp;&ensp; ```__eq__(vec) -> Vector```: Same as equals(vec)  
-&ensp;&ensp;&ensp; ```__ne__(vec) -> Vector```: Opposite of __eq__(vec)  
+&ensp;&ensp;&ensp; ```__ne__(vec) -> Vector```: Opposite of \__eq__(vec)  
 &ensp;&ensp;&ensp; ```__repr__(vec) -> Vector```: Returns the string "Vector at (x, y, z)",used in the print statement  
 </details>
