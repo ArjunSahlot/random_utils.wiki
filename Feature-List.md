@@ -66,7 +66,7 @@
 <details>
 <summary><code>is_prime</code></summary>
 
-&ensp;&ensp;&ensp; Check if a number is prime or not.
+&ensp;&ensp;&ensp; Check if a number is prime or not.  
 &ensp;&ensp;&ensp; Input: ```int```, Output: ```bool```
 ```py
    >>> is_prime(1)
@@ -112,6 +112,7 @@ A large class of very useful vector methods.
 &ensp;&ensp;&ensp; ```copy() -> Vector```: Returns another instance of the vector class with same properties  
 &ensp;&ensp;&ensp; ```get_mag() -> float```: Returns the magnitude of the vector  
 &ensp;&ensp;&ensp; ```get_magsq() -> float```: Returns the squared magnitude of the vector  
+&ensp;&ensp;&ensp; ```set_mag(mag) -> float```: Sets the magnitude of the vector to the given magnitude, preserves direction  
 &ensp;&ensp;&ensp; ```normalize() -> None```: Same as set_mag(1), makes it a unit vector  
 &ensp;&ensp;&ensp; ```rem(vec) -> None```: Sets remainder of a vector when it is divided by another vector  
 &ensp;&ensp;&ensp; ```dist(vec) -> float```: Returns the distance between the terminal points of the vector  
