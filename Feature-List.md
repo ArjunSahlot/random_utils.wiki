@@ -108,4 +108,10 @@
 
 <details>
 <summary><code>vector</code></summary>
+
+A large class of very useful vector methods.
+<br>
+&ensp;&ensp;&ensp; ```__init__(x=0, y=0, z=0)```: Initializes a vector.
+&ensp;&ensp;&ensp; ```from_degrees(degrees)```: Initializes a vector with a degrees angle.
+&ensp;&ensp;&ensp; ```from_radians(radians)```: Initializes a vector with a radians angle.
 </details>
