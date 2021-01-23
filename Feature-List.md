@@ -11,10 +11,12 @@
 &ensp;&ensp;&ensp; HLS &#8594; RGB, HSV, YIQ  
 &ensp;&ensp;&ensp; YIQ &#8594; RGB, HSV, HLS  
 &ensp;&ensp;&ensp;These conversions take an array with 3 values and return the converted color as an array
+
 ```py
    >>> rgb_to_hsv((255, 0, 255))
    array([212.5, 255. , 255. ])
 ```
+
 </details>
 
 
@@ -24,7 +26,16 @@
 <summary><code>flatten</code></summary>
 
 &ensp;&ensp;&ensp; Flattens a list with any amount of depths into a single depth list.  
-&ensp;&ensp;&ensp; ```[[1, 2, 3, [4, [5], 6]], [7, [8], [9]]]``` &#8594; ```[1, 2, 3, 4, 5, 6, 7, 8, 9]```
+&ensp;&ensp;&ensp; Note: Returns a generator. In order to convert it into list simply use list() over the output of flatten.  
+
+```py
+   >>> from random_utils.funcs import flatten
+   >>> flatten([[1, 2, 3, [4, [5], 6]], [7, [8], [9]]])
+   <generator object flatten at 0x7f827a214ba0>
+   >>> list(flatten([[1, 2, 3, [4, [5], 6]], [7, [8], [9]]]))
+   [1, 2, 3, 4, 5, 6, 7, 8, 9]
+```
+
 </details>
 
 <details>
@@ -32,26 +43,39 @@
 
 &ensp;&ensp;&ensp; Crash your program, end all the threads.  
 &ensp;&ensp;&ensp; Uses <code>ctypes</code>.
+
+```py
+   >>> from random_utils.funcs import crash
+   >>> crash()
+   Segmentation fault (core dumped)
+```
+
 </details>
 
 <details>
 <summary><code>diff</code></summary>
 
 &ensp;&ensp;&ensp; Calculate the difference of 2 lists of the same length
+
 ```py
+   >>> from random_utils.funcs import diff
    >>> print(diff([3, 1, 5], [2, 5, 6]))
    array([ 1, -4, -1])
 ```
+
 </details>
 
 <details>
 <summary><code>map_range</code></summary>
 
 &ensp;&ensp;&ensp;A function that maps a number from one range to another (linear interpolation)
+
 ```py
+   >>> from random_utils.funcs import map_range
    >>> map_range(8, (0, 10), (0, 100), to_int=False)
    80.0
 ```
+
 </details>
 
 <details>
@@ -68,7 +92,10 @@
 
 &ensp;&ensp;&ensp; Check if a number is prime or not.  
 &ensp;&ensp;&ensp; Input: ```int```, Output: ```bool```
+
+
 ```py
+   >>> from random_utils.math import is_prime
    >>> is_prime(1)
    False
    >>> is_prime(15)
@@ -80,13 +107,16 @@
    >>> is_prime(17)
    True
 ```
+
 </details>
 
 <details>
 <summary><code>find_factors</code></summary>
 
 &ensp;&ensp;&ensp; Find all the factors of a number.
+
 ```py
+   >>> from random_utils.math import find_factors
    >>> find_factors(18)
    [1, 2, 3, 6, 9, 18]
    >>> find_factors(360)
@@ -98,6 +128,7 @@
    >>> find_factors(21)
    [1, 3, 7, 21]
 ```
+
 </details>
 
 <details>
@@ -134,4 +165,33 @@ A large class of very useful vector methods.
 &ensp;&ensp;&ensp; ```__eq__(vec) -> Vector```: Same as equals(vec)  
 &ensp;&ensp;&ensp; ```__ne__(vec) -> Vector```: Opposite of \_\_eq\_\_(vec)  
 &ensp;&ensp;&ensp; ```__repr__(vec) -> Vector```: Returns the string "Vector at (x, y, z)",used in the print statement  
+</details>
+
+
+## Pygame
+
+Note implemented yet. Soon will have various useful elements you can draw on a pygame surface.
+
+
+## Time
+
+<details>
+<summary><code>time_this</code></summary>
+
+&ensp;&ensp;&ensp; This is a decorator which prints out the amount of time it took a function to run.
+
+```py
+   import time
+   from random_utils.time import time_this
+
+
+   @time_this
+   def my_func():
+      time.sleep(1)
+
+   my_func()
+
+   # Outputs "Function: my_func, Time: 1.0011506080627441"
+```
+
 </details>
