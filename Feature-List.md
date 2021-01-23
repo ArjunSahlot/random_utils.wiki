@@ -41,3 +41,19 @@
    array([ 1, -4, -1])
 ```
 </details>
+
+<details>
+<summary><code>map_range</code></summary>
+
+A function that maps a number from one range to another (linear interpolation)
+```py
+   >>> map_range(8, (0, 10), (0, 100), to_int=False)
+   80.0
+```
+</details>
+
+<details open>
+<summary><code>useless_func</code></summary>
+
+A "useless" function that returns the input. If you input multiple values it will return all of them.
+</details>
