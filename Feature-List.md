@@ -125,7 +125,7 @@ A large class of very useful vector methods.
 &ensp;&ensp;&ensp; ```mult(val) -> None```: Multiplies the given scalar by itself  
 &ensp;&ensp;&ensp; ```dot(vec) -> float```: Returns the value of a dot product between another vector  
 &ensp;&ensp;&ensp; ```cross(vec) -> float```: Returns the value of a cross product between another vector  
-&ensp;&ensp;&ensp; ```equals(vec) -> bool```: Returns whether or not the terminal points of both the vectors are the same
+&ensp;&ensp;&ensp; ```equals(vec) -> bool```: Returns whether or not the terminal points of both the vectors are the same  
 &ensp;&ensp;&ensp; ```__add__(vec) -> Vector```: Returns sum of added vectors  
 &ensp;&ensp;&ensp; ```__sub__(vec) -> Vector```: Returns difference of subtracted vectors  
 &ensp;&ensp;&ensp; ```__truediv__(scalar) -> Vector```: Returns division of itself and scalar  
