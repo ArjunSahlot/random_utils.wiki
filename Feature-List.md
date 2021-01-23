@@ -76,10 +76,15 @@
 &ensp;&ensp;&ensp; Input: ```int```, Output: ```bool```
 ```py
    >>> is_prime(1)
+   False
    >>> is_prime(15)
+   False
    >>> is_prime(11)
+   True
    >>> is_prime(98)
+   False
    >>> is_prime(17)
+   True
 ```
 </details>
 
@@ -88,6 +93,16 @@
 
 &ensp;&ensp;&ensp; Find all the factors of a number.
 ```py
+   >>> find_factors(18)
+   [1, 2, 3, 6, 9, 18]
+   >>> find_factors(360)
+   [1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40, 45, 60, 72, 90, 120, 180, 360]
+   >>> find_factors(19)
+   [1, 19]
+   >>> find_factors(14, sort=False)
+   [1, 2, 14, 7]
+   >>> find_factors(21)
+   [1, 3, 7, 21]
 ```
 </details>
 
