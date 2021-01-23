@@ -170,7 +170,7 @@ A large class of very useful vector methods.
 
 ## Pygame
 
-Note implemented yet. Soon will have various useful elements you can draw on a pygame surface.
+Note: Not implemented yet. Soon will have various useful elements you can draw on a pygame surface.
 
 
 ## Time
