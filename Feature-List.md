@@ -6,14 +6,10 @@
 <details>
 <summary>Conversions</summary>
 
-&ensp;&ensp;&ensp; RGB &#8594; HSV, HLS, YIQ
-<br>
-&ensp;&ensp;&ensp; HSV &#8594; RGB, HLS, YIQ
-<br>
-&ensp;&ensp;&ensp; HLS &#8594; RGB, HSV, YIQ
-<br>
-&ensp;&ensp;&ensp; YIQ &#8594; RGB, HSV, HLS
-<br>
+&ensp;&ensp;&ensp; RGB &#8594; HSV, HLS, YIQ  
+&ensp;&ensp;&ensp; HSV &#8594; RGB, HLS, YIQ  
+&ensp;&ensp;&ensp; HLS &#8594; RGB, HSV, YIQ  
+&ensp;&ensp;&ensp; YIQ &#8594; RGB, HSV, HLS  
 &ensp;&ensp;&ensp;These conversions take an array with 3 values and return the converted color as an array
 ```py
    >>> rgb_to_hsv((255, 0, 255))
@@ -27,16 +23,14 @@
 <details>
 <summary><code>flatten</code></summary>
 
-&ensp;&ensp;&ensp; Flattens a list with any amount of depths into a single depth list.
-<br>
+&ensp;&ensp;&ensp; Flattens a list with any amount of depths into a single depth list.  
 &ensp;&ensp;&ensp; ```[[1, 2, 3, [4, [5], 6]], [7, [8], [9]]]``` &#8594; ```[1, 2, 3, 4, 5, 6, 7, 8, 9]```
 </details>
 
 <details>
 <summary><code>crash</code></summary>
 
-&ensp;&ensp;&ensp; Crash your program, end all the threads.
-<br>
+&ensp;&ensp;&ensp; Crash your program, end all the threads.  
 &ensp;&ensp;&ensp; Uses <code>ctypes</code>.
 </details>
 
@@ -109,9 +103,26 @@
 <details>
 <summary><code>vector</code></summary>
 
-A large class of very useful vector methods.
-<br>
-&ensp;&ensp;&ensp; ```__init__(x=0, y=0, z=0)```: Initializes a vector.
-&ensp;&ensp;&ensp; ```from_degrees(degrees)```: Initializes a vector with a degrees angle.
-&ensp;&ensp;&ensp; ```from_radians(radians)```: Initializes a vector with a radians angle.
+A large class of very useful vector methods.  
+&ensp;&ensp;&ensp; ```__init__(x=0, y=0, z=0) -> None```: Initializes a vector  
+&ensp;&ensp;&ensp; ```from_degrees(degrees) -> None```: Initializes a vector with a degrees angle  
+&ensp;&ensp;&ensp; ```from_radians(radians) -> None```: Initializes a vector with a radians angle  
+&ensp;&ensp;&ensp; ```get_dir() -> float```: Gets the angle/direction the vector is pointing to in radians  
+&ensp;&ensp;&ensp; ```get_angle() -> float```: Same as get_dir  
+&ensp;&ensp;&ensp; ```copy() -> Vector```: Returns another instance of the vector class with same properties  
+&ensp;&ensp;&ensp; ```get_mag() -> float```: Returns the magnitude of the vector  
+&ensp;&ensp;&ensp; ```get_magsq() -> float```: Returns the squared magnitude of the vector  
+&ensp;&ensp;&ensp; ```normalize() -> None```: Same as set_mag(1), makes it a unit vector  
+&ensp;&ensp;&ensp; ```rem(vec) -> None```: Sets remainder of a vector when it is divided by another vector  
+&ensp;&ensp;&ensp; ```dist(vec) -> float```: Returns the distance between the terminal points of the vector  
+&ensp;&ensp;&ensp; ```limit(min_val=None, max_val=None, axes=("x", "y", "z")) -> float```: Bounds the specified axes to the specified limits  
+&ensp;&ensp;&ensp; ```get_list() -> list```: Returns as list of terminal point of the vector, ```[x, y, z]```  
+&ensp;&ensp;&ensp; ```get_array() -> list```: Same as get_list  
+&ensp;&ensp;&ensp; ```add(vec) -> None```: Adds the given vector to itself  
+&ensp;&ensp;&ensp; ```sub() -> None```: Subtracts the given vector from itself  
+&ensp;&ensp;&ensp; ```div(scalar, floor=False) -> None```: Divides the given scalar by itself, floors result if specified   
+&ensp;&ensp;&ensp; ```mult(val) -> None```: Multiplies the given scalar by itself  
+&ensp;&ensp;&ensp; ```dot(vec) -> float```: Returns the value of a dot product between another vector  
+&ensp;&ensp;&ensp; ```cross(vec) -> float```: Returns the value of a cross product between another vector  
+&ensp;&ensp;&ensp; ```equals(vec) -> bool```: Returns whether or not the terminal points of both the vectors are the same
 </details>
