@@ -121,9 +121,17 @@ A large class of very useful vector methods.
 &ensp;&ensp;&ensp; ```get_array() -> list```: Same as get_list  
 &ensp;&ensp;&ensp; ```add(vec) -> None```: Adds the given vector to itself  
 &ensp;&ensp;&ensp; ```sub() -> None```: Subtracts the given vector from itself  
-&ensp;&ensp;&ensp; ```div(scalar, floor=False) -> None```: Divides the given scalar by itself, floors result if specified   
+&ensp;&ensp;&ensp; ```div(scalar, floor=False) -> None```: Divides the given scalar by itself, floors result if specified  
 &ensp;&ensp;&ensp; ```mult(val) -> None```: Multiplies the given scalar by itself  
 &ensp;&ensp;&ensp; ```dot(vec) -> float```: Returns the value of a dot product between another vector  
 &ensp;&ensp;&ensp; ```cross(vec) -> float```: Returns the value of a cross product between another vector  
 &ensp;&ensp;&ensp; ```equals(vec) -> bool```: Returns whether or not the terminal points of both the vectors are the same
+&ensp;&ensp;&ensp; ```__add__(vec) -> Vector```: Returns sum of added vectors  
+&ensp;&ensp;&ensp; ```__sub__(vec) -> Vector```: Returns difference of subtracted vectors  
+&ensp;&ensp;&ensp; ```__truediv__(scalar) -> Vector```: Returns division of itself and scalar  
+&ensp;&ensp;&ensp; ```__floordiv__(scalar) -> Vector```: Returns division of itself and scalar  
+&ensp;&ensp;&ensp; ```__mul__(vec) -> Vector```: Returns product of multiplied vectors  
+&ensp;&ensp;&ensp; ```__eq__(vec) -> Vector```: Same as equals(vec)  
+&ensp;&ensp;&ensp; ```__ne__(vec) -> Vector```: Opposite of __eq__(vec)  
+&ensp;&ensp;&ensp; ```__repr__(vec) -> Vector```: Returns the string "Vector at (x, y, z)",used in the print statement  
 </details>
