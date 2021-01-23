@@ -7,9 +7,13 @@
 <summary>Conversions</summary>
 
 &ensp;&ensp;&ensp; RGB &#8594; HSV, HLS, YIQ
+<br>
 &ensp;&ensp;&ensp; HSV &#8594; RGB, HLS, YIQ
+<br>
 &ensp;&ensp;&ensp; HLS &#8594; RGB, HSV, YIQ
+<br>
 &ensp;&ensp;&ensp; YIQ &#8594; RGB, HSV, HLS
+<br>
 &ensp;&ensp;&ensp;These conversions take an array with 3 values and return the converted color as an array
 ```py
    >>> rgb_to_hsv((255, 0, 255))
@@ -24,6 +28,7 @@
 <summary><code>flatten</code></summary>
 
 &ensp;&ensp;&ensp; Flattens a list with any amount of depths into a single depth list.
+<br>
 &ensp;&ensp;&ensp; ```[[1, 2, 3, [4, [5], 6]], [7, [8], [9]]]``` &#8594; ```[1, 2, 3, 4, 5, 6, 7, 8, 9]```
 </details>
 
@@ -31,6 +36,7 @@
 <summary><code>crash</code></summary>
 
 &ensp;&ensp;&ensp; Crash your program, end all the threads.
+<br>
 &ensp;&ensp;&ensp; Uses <code>ctypes</code>.
 </details>
 
