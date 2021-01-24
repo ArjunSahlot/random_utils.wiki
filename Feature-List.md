@@ -228,7 +228,7 @@
 &ensp;&ensp;&ensp; ```__ne__(vec) -> bool```: Opposite of \_\_eq\_\_(vec)  
 &ensp;&ensp;&ensp; ```__repr__() -> str```: Returns the string "Vector at (x, y, z)",used in the print statement  
 &ensp;&ensp;&ensp; ```__iter__() -> None```: Used in iterating over itself(in ```for``` loop)  
-&ensp;&ensp;&ensp; ```__getitem__(slice) -> Any```: Used when indexing a Vector, returns the element(s) at that index or slice   
+&ensp;&ensp;&ensp; ```__getitem__(slice) -> Any```: Used when indexing a Vector, returns the element(s) at that index or slice  
 </details>
 
 
