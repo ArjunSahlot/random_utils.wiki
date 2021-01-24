@@ -193,8 +193,8 @@
 &ensp;&ensp;&ensp; ```__init__(x=0, y=0, z=0) -> None```: Initializes a vector  
 &ensp;&ensp;&ensp; ```from_degrees(degrees) -> None```: Initializes a vector with a degrees angle  
 &ensp;&ensp;&ensp; ```from_radians(radians) -> None```: Initializes a vector with a radians angle  
-&ensp;&ensp;&ensp; ```get_dir() -> float```: Gets the angle/direction the vector is pointing to in radians  
-&ensp;&ensp;&ensp; ```get_angle() -> float```: Same as get_dir  
+&ensp;&ensp;&ensp; ```get_rad() -> float```: Gets the angle/direction the vector is pointing to in radians  
+&ensp;&ensp;&ensp; ```get_deg() -> float```: Gets the angle/direction the vector is pointing to in degrees  
 &ensp;&ensp;&ensp; ```copy() -> Vector```: Returns another instance of the vector class with same properties  
 &ensp;&ensp;&ensp; ```get_mag() -> float```: Returns the magnitude of the vector  
 &ensp;&ensp;&ensp; ```get_magsq() -> float```: Returns the squared magnitude of the vector  
@@ -205,6 +205,13 @@
 &ensp;&ensp;&ensp; ```limit(min_val=None, max_val=None, axes=("x", "y", "z")) -> float```: Bounds the specified axes to the specified limits  
 &ensp;&ensp;&ensp; ```get_list() -> list```: Returns as list of terminal point of the vector, ```[x, y, z]```  
 &ensp;&ensp;&ensp; ```get_array() -> list```: Same as get_list  
+&ensp;&ensp;&ensp; ```set_rad(radians) -> None```: Sets the angle of the vector in radians, preserves the magnitude  
+&ensp;&ensp;&ensp; ```set_deg(degrees) -> None```: Sets the angle of the vector in degrees, preserves the magnitude  
+&ensp;&ensp;&ensp; ```rotate_rad(radians) -> None```: Rotates the vector the given amount of radians counter-clockwise  
+&ensp;&ensp;&ensp; ```rotate_deg(degrees) -> None```: Rotates the vector the given amount of degrees counter-clockwise  
+&ensp;&ensp;&ensp; ```rad_between(vec) -> float```: Calculates the amount of radians between itself and the given vector  
+&ensp;&ensp;&ensp; ```deg_between(vec) -> float```: Calculates the amount of degrees between itself and the given vector  
+&ensp;&ensp;&ensp; ```linterp(vec, amt) -> None```: Linear interpolate the vector to the given vector  
 &ensp;&ensp;&ensp; ```add(vec) -> None```: Adds the given vector to itself  
 &ensp;&ensp;&ensp; ```sub() -> None```: Subtracts the given vector from itself  
 &ensp;&ensp;&ensp; ```div(scalar, floor=False) -> None```: Divides the given scalar by itself, floors result if specified  
