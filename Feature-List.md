@@ -87,7 +87,7 @@
 
 ## Datatypes
 
-<details open>
+<details>
 <summary><code>Stack</code></summary>
 
 &ensp;&ensp;&ensp; A large class of very useful vector methods.  
