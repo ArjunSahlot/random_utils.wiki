@@ -92,7 +92,7 @@
 
 &ensp;&ensp;&ensp; A large class of very useful stack methods.  
 &ensp;&ensp;&ensp; ```__init__(*args) -> None```: Initializes a stack  
-&ensp;&ensp;&ensp; ```size() -> int```: Returns length of the stack, identical to ```len(\<Stack instance\>)```   
+&ensp;&ensp;&ensp; ```size() -> int```: Returns length of the stack, identical to ```len(<Stack instance>)```   
 &ensp;&ensp;&ensp; ```push(element) -> None```: Appends a element to the stack  
 &ensp;&ensp;&ensp; ```append(element) -> None```: Same as push  
 &ensp;&ensp;&ensp; ```pop(element) -> Any```: Removes a element from the stack, returns that element  
@@ -118,7 +118,7 @@
 
 &ensp;&ensp;&ensp; A large class of very useful queue methods.  
 &ensp;&ensp;&ensp; ```__init__(*args) -> None```: Initializes a queue  
-&ensp;&ensp;&ensp; ```size() -> int```: Returns length of the queue, identical to ```len(\<Queue instance\>)```   
+&ensp;&ensp;&ensp; ```size() -> int```: Returns length of the queue, identical to ```len(<Queue instance>)```   
 &ensp;&ensp;&ensp; ```push(element) -> None```: Appends a element to the queue  
 &ensp;&ensp;&ensp; ```append(element) -> None```: Same as push  
 &ensp;&ensp;&ensp; ```pop(element) -> Any```: Removes a element from the queue, returns that element  
