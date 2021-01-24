@@ -91,24 +91,50 @@
 <summary><code>Stack</code></summary>
 
 &ensp;&ensp;&ensp; A large class of very useful vector methods.  
+&ensp;&ensp;&ensp; ```__init__(*args) -> None```: Initializes a queue  
+&ensp;&ensp;&ensp; ```size() -> int```: Returns length of the queue, identical to ```len(\<Stack instance\>)```   
+&ensp;&ensp;&ensp; ```push(element) -> None```: Appends a element to the queue  
+&ensp;&ensp;&ensp; ```append(element) -> None```: Same as push  
+&ensp;&ensp;&ensp; ```pop(element) -> Any```: Removes a element from the queue, returns that element  
+&ensp;&ensp;&ensp; ```get_list() -> list```: Returns a list of the current queue  
+&ensp;&ensp;&ensp; ```get_array() -> list```: Same as get_list  
+&ensp;&ensp;&ensp; ```add(lst) -> Stack```: Extends the queue with a given list, similar to ```list.extend()```  
+&ensp;&ensp;&ensp; ```extend(lst) -> Stack```: Same as add  
+&ensp;&ensp;&ensp; ```sub(val) -> Stack```: Subtracts the given value from all the elements of the queue  
+&ensp;&ensp;&ensp; ```mul(val, individually=True) -> Stack```: Duplicates the queue val number of times(when individually=False), or multiplies each element of the queue with the given value  
+&ensp;&ensp;&ensp; ```div(val) -> Stack```: Divides each element of the queue with the give value  
+&ensp;&ensp;&ensp; ```__getitem__(slice) -> Any```: Used for indexing a item of the queue, returns the element(s) at that index or slice  
+&ensp;&ensp;&ensp; ```__iter__() -> iter```: Used in iterating over itself(in ```for``` loop)  
+&ensp;&ensp;&ensp; ```__add__(lst) -> Stack```: Returns a extended queue with the given list  
+&ensp;&ensp;&ensp; ```__sub__(val) -> Stack```: Returns a Stack with all elements subtracted from the given value  
+&ensp;&ensp;&ensp; ```__mul__(val, individually=True) -> Stack```: Returns a Stack either duplicated val number of times(when individually=False), or a Stack with all elements multiplied by the given value  
+&ensp;&ensp;&ensp; ```__div__(val) -> Stack```: Returns a Stack with each current element divided by the given value  
+&ensp;&ensp;&ensp; ```__len__() -> int```: Returns the length of the queue  
+&ensp;&ensp;&ensp; ```__repr__() -> str```: Returns a string, used for ```print```  
+</details>
+
+<details>
+<summary><code>Queue</code></summary>
+
+&ensp;&ensp;&ensp; A large class of very useful vector methods.  
 &ensp;&ensp;&ensp; ```__init__(*args) -> None```: Initializes a stack  
-&ensp;&ensp;&ensp; ```size() -> int```: Returns length of the stack, identical to ```len(\<Stack instance\>)```   
+&ensp;&ensp;&ensp; ```size() -> int```: Returns length of the stack, identical to ```len(\<Queue instance\>)```   
 &ensp;&ensp;&ensp; ```push(element) -> None```: Appends a element to the stack  
 &ensp;&ensp;&ensp; ```append(element) -> None```: Same as push  
 &ensp;&ensp;&ensp; ```pop(element) -> Any```: Removes a element from the stack, returns that element  
 &ensp;&ensp;&ensp; ```get_list() -> list```: Returns a list of the current stack  
 &ensp;&ensp;&ensp; ```get_array() -> list```: Same as get_list  
-&ensp;&ensp;&ensp; ```add(lst) -> Stack```: Extends the stack with a given list, similar to ```list.extend()```  
-&ensp;&ensp;&ensp; ```extend(lst) -> Stack```: Same as add  
-&ensp;&ensp;&ensp; ```sub(val) -> Stack```: Subtracts the given value from all the elements of the stack  
-&ensp;&ensp;&ensp; ```mul(val, individually=True) -> Stack```: Duplicates the stack val number of times(when individually=False), or multiplies each element of the stack with the given value  
-&ensp;&ensp;&ensp; ```div(val) -> Stack```: Divides each element of the stack with the give value  
+&ensp;&ensp;&ensp; ```add(lst) -> Queue```: Extends the stack with a given list, similar to ```list.extend()```  
+&ensp;&ensp;&ensp; ```extend(lst) -> Queue```: Same as add  
+&ensp;&ensp;&ensp; ```sub(val) -> Queue```: Subtracts the given value from all the elements of the stack  
+&ensp;&ensp;&ensp; ```mul(val, individually=True) -> Queue```: Duplicates the stack val number of times(when individually=False), or multiplies each element of the stack with the given value  
+&ensp;&ensp;&ensp; ```div(val) -> Queue```: Divides each element of the stack with the give value  
 &ensp;&ensp;&ensp; ```__getitem__(slice) -> Any```: Used for indexing a item of the stack, returns the element(s) at that index or slice  
 &ensp;&ensp;&ensp; ```__iter__() -> iter```: Used in iterating over itself(in ```for``` loop)  
-&ensp;&ensp;&ensp; ```__add__(lst) -> Stack```: Returns a extended stack with the given list  
-&ensp;&ensp;&ensp; ```__sub__(val) -> Stack```: Returns a Stack with all elements subtracted from the given value  
-&ensp;&ensp;&ensp; ```__mul__(val, individually=True) -> Stack```: Returns a Stack either duplicated val number of times(when individually=False), or a Stack with all elements multiplied by the given value  
-&ensp;&ensp;&ensp; ```__div__(val) -> Stack```: Returns a Stack with each current element divided by the given value  
+&ensp;&ensp;&ensp; ```__add__(lst) -> Queue```: Returns a extended stack with the given list  
+&ensp;&ensp;&ensp; ```__sub__(val) -> Queue```: Returns a Queue with all elements subtracted from the given value  
+&ensp;&ensp;&ensp; ```__mul__(val, individually=True) -> Queue```: Returns a Queue either duplicated val number of times(when individually=False), or a Queue with all elements multiplied by the given value  
+&ensp;&ensp;&ensp; ```__div__(val) -> Queue```: Returns a Queue with each current element divided by the given value  
 &ensp;&ensp;&ensp; ```__len__() -> int```: Returns the length of the stack  
 &ensp;&ensp;&ensp; ```__repr__() -> str```: Returns a string, used for ```print```  
 </details>
