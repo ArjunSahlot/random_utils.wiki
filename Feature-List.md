@@ -86,6 +86,7 @@
 
 
 ## Datatypes
+
 <details>
 <summary><code>Stack</code></summary>
 
