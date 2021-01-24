@@ -1,4 +1,4 @@
-# Feature List of random_utils0.1.4
+# Feature List of random_utils0.1.6
 
 
 ## Colors
@@ -87,11 +87,22 @@
 
 ## Datatypes
 
-<details>
+<details open>
 <summary><code>Stack</code></summary>
 
 &ensp;&ensp;&ensp; A large class of very useful vector methods.  
-&ensp;&ensp;&ensp; ```__init__(*args*) -> None```: Initializes a stack  
+&ensp;&ensp;&ensp; ```__init__(*args) -> None```: Initializes a stack  
+&ensp;&ensp;&ensp; ```size() -> int```: Returns length of the stack, identical to len(\<Stack instance\>)   
+&ensp;&ensp;&ensp; ```push(element) -> None```: Appends a element to the stack  
+&ensp;&ensp;&ensp; ```append(element) -> None```: Same as push  
+&ensp;&ensp;&ensp; ```pop(element) -> Any```: Removes a element from the stack, returns that element  
+&ensp;&ensp;&ensp; ```get_list() -> list```: Returns a list of the current stack  
+&ensp;&ensp;&ensp; ```get_array() -> list```: Same as get_list  
+&ensp;&ensp;&ensp; ```__getitem__(slice) -> Any```: Used for indexing a item of the stack, returns the element(s) at that index or slice   
+&ensp;&ensp;&ensp; ```__iter__() -> iter```: Used in iterating over itself(in ```for``` loop)  
+&ensp;&ensp;&ensp; ```__add__(lst) -> None```: Extends the stack with a given list  
+&ensp;&ensp;&ensp; ```__sub__(num) -> None```: Extends the stack with a given list  
+
 </details>
 
 
@@ -176,7 +187,7 @@
 &ensp;&ensp;&ensp; ```__ne__(vec) -> bool```: Opposite of \_\_eq\_\_(vec)  
 &ensp;&ensp;&ensp; ```__repr__() -> str```: Returns the string "Vector at (x, y, z)",used in the print statement  
 &ensp;&ensp;&ensp; ```__iter__() -> None```: Used in iterating over itself(in ```for``` loop)  
-&ensp;&ensp;&ensp; ```__getitem__(slice) -> None```: Used when indexing a Vector   
+&ensp;&ensp;&ensp; ```__getitem__(slice) -> Any```: Used when indexing a Vector, returns the element(s) at that index or slice   
 </details>
 
 
