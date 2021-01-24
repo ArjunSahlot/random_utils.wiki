@@ -85,6 +85,15 @@
 </details>
 
 
+## Datatypes
+<details>
+<summary><code>Stack</code></summary>
+
+&ensp;&ensp;&ensp; A large class of very useful vector methods.  
+&ensp;&ensp;&ensp; ```__init__(*args*) -> None```: Initializes a stack  
+</details>
+
+
 ## Math
 
 <details>
@@ -132,7 +141,7 @@
 </details>
 
 <details>
-<summary><code>vector</code></summary>
+<summary><code>Vector</code></summary>
 
 &ensp;&ensp;&ensp; A large class of very useful vector methods.  
 &ensp;&ensp;&ensp; ```__init__(x=0, y=0, z=0) -> None```: Initializes a vector  
@@ -164,8 +173,9 @@
 &ensp;&ensp;&ensp; ```__mul__(vec) -> Vector```: Returns product of multiplied vectors  
 &ensp;&ensp;&ensp; ```__eq__(vec) -> bool```: Same as equals(vec)  
 &ensp;&ensp;&ensp; ```__ne__(vec) -> bool```: Opposite of \_\_eq\_\_(vec)  
-&ensp;&ensp;&ensp; ```__repr__(vec) -> str```: Returns the string "Vector at (x, y, z)",used in the print statement  
-&ensp;&ensp;&ensp; ```__iter__(vec) -> None```: Returns the string "Vector at (x, y, z)",used in the print statement  
+&ensp;&ensp;&ensp; ```__repr__() -> str```: Returns the string "Vector at (x, y, z)",used in the print statement  
+&ensp;&ensp;&ensp; ```__iter__() -> None```: Used in iterating over itself(in ```for``` loop)  
+&ensp;&ensp;&ensp; ```__getitem__(slice) -> None```: Used when indexing a Vector   
 </details>
 
 
