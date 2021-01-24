@@ -90,7 +90,7 @@
 <details>
 <summary><code>Stack</code></summary>
 
-&ensp;&ensp;&ensp; A large class of very useful vector methods.  
+&ensp;&ensp;&ensp; A large class of very useful stack methods.  
 &ensp;&ensp;&ensp; ```__init__(*args) -> None```: Initializes a stack  
 &ensp;&ensp;&ensp; ```size() -> int```: Returns length of the stack, identical to ```len(\<Stack instance\>)```   
 &ensp;&ensp;&ensp; ```push(element) -> None```: Appends a element to the stack  
@@ -116,7 +116,7 @@
 <details>
 <summary><code>Queue</code></summary>
 
-&ensp;&ensp;&ensp; A large class of very useful vector methods.  
+&ensp;&ensp;&ensp; A large class of very useful queue methods.  
 &ensp;&ensp;&ensp; ```__init__(*args) -> None```: Initializes a queue  
 &ensp;&ensp;&ensp; ```size() -> int```: Returns length of the queue, identical to ```len(\<Queue instance\>)```   
 &ensp;&ensp;&ensp; ```push(element) -> None```: Appends a element to the queue  
