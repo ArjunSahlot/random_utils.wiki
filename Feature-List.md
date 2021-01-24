@@ -1,4 +1,4 @@
-# Feature List of random_utils0.1.6
+# Feature List of random_utils0.1.7
 
 
 ## Colors
