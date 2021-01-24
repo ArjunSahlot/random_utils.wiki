@@ -1,4 +1,4 @@
-# Feature List of random_utils0.1.2
+# Feature List of random_utils0.1.3
 
 
 ## Colors
@@ -134,7 +134,7 @@
 <details>
 <summary><code>vector</code></summary>
 
-A large class of very useful vector methods.  
+&ensp;&ensp;&ensp; A large class of very useful vector methods.  
 &ensp;&ensp;&ensp; ```__init__(x=0, y=0, z=0) -> None```: Initializes a vector  
 &ensp;&ensp;&ensp; ```from_degrees(degrees) -> None```: Initializes a vector with a degrees angle  
 &ensp;&ensp;&ensp; ```from_radians(radians) -> None```: Initializes a vector with a radians angle  
