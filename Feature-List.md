@@ -13,6 +13,7 @@
 &ensp;&ensp;&ensp;These conversions take an array with 3 values and return the converted color as an array
 
 ```py
+   >>> from random_utils.colors.conversions import rgb_to_hsv
    >>> rgb_to_hsv((255, 0, 255))
    array([212.5, 255. , 255. ])
 ```
