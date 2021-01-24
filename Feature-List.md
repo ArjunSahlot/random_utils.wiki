@@ -211,7 +211,7 @@
 &ensp;&ensp;&ensp; ```rotate_deg(degrees) -> None```: Rotates the vector the given amount of degrees counter-clockwise  
 &ensp;&ensp;&ensp; ```rad_between(vec) -> float```: Calculates the amount of radians between itself and the given vector  
 &ensp;&ensp;&ensp; ```deg_between(vec) -> float```: Calculates the amount of degrees between itself and the given vector  
-&ensp;&ensp;&ensp; ```linterp(vec, amt) -> None```: Linear interpolate the vector to the given vector  
+&ensp;&ensp;&ensp; ```linterp(vec, amt) -> None```: Linear interpolate the vector to the given vector by the given amount  
 &ensp;&ensp;&ensp; ```add(vec) -> None```: Adds the given vector to itself  
 &ensp;&ensp;&ensp; ```sub() -> None```: Subtracts the given vector from itself  
 &ensp;&ensp;&ensp; ```div(scalar, floor=False) -> None```: Divides the given scalar by itself, floors result if specified  
