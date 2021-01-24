@@ -162,9 +162,10 @@ A large class of very useful vector methods.
 &ensp;&ensp;&ensp; ```__truediv__(scalar) -> Vector```: Returns division of itself and scalar  
 &ensp;&ensp;&ensp; ```__floordiv__(scalar) -> Vector```: Returns division of itself and scalar  
 &ensp;&ensp;&ensp; ```__mul__(vec) -> Vector```: Returns product of multiplied vectors  
-&ensp;&ensp;&ensp; ```__eq__(vec) -> Vector```: Same as equals(vec)  
-&ensp;&ensp;&ensp; ```__ne__(vec) -> Vector```: Opposite of \_\_eq\_\_(vec)  
-&ensp;&ensp;&ensp; ```__repr__(vec) -> Vector```: Returns the string "Vector at (x, y, z)",used in the print statement  
+&ensp;&ensp;&ensp; ```__eq__(vec) -> bool```: Same as equals(vec)  
+&ensp;&ensp;&ensp; ```__ne__(vec) -> bool```: Opposite of \_\_eq\_\_(vec)  
+&ensp;&ensp;&ensp; ```__repr__(vec) -> str```: Returns the string "Vector at (x, y, z)",used in the print statement  
+&ensp;&ensp;&ensp; ```__iter__(vec) -> None```: Returns the string "Vector at (x, y, z)",used in the print statement  
 </details>
 
 
