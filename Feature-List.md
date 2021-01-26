@@ -1,4 +1,4 @@
-# Feature List of random_utils0.1.9
+# Feature List of random_utils0.2.0
 
 
 ## Colors
@@ -122,7 +122,9 @@
 &ensp;&ensp;&ensp; ```size() -> int```: Returns length of the queue, identical to ```len(<Queue instance>)```   
 &ensp;&ensp;&ensp; ```push(element) -> None```: Appends a element to the queue  
 &ensp;&ensp;&ensp; ```append(element) -> None```: Same as push  
-&ensp;&ensp;&ensp; ```pop(element) -> Any```: Removes a element from the queue, returns that element  
+&ensp;&ensp;&ensp; ```enqueue(element) -> None```: Same as push  
+&ensp;&ensp;&ensp; ```pop() -> Any```: Removes a element from the queue, returns that element  
+&ensp;&ensp;&ensp; ```dequeue() -> Any```: Same as pop  
 &ensp;&ensp;&ensp; ```get_list() -> list```: Returns a list of the current queue  
 &ensp;&ensp;&ensp; ```get_array() -> list```: Same as get_list  
 &ensp;&ensp;&ensp; ```add(lst) -> Queue```: Extends the queue with a given list, similar to ```list.extend()```  
